@@ -24,7 +24,12 @@
         NONE = 0x00000000,
 
         /// <summary>
-        /// 0x0001 0000: This role can use Ppl 
+        /// 0x0000 0001 All remote users will need this flag to use Para Track 
+        /// </summary>
+        REMOTE_BASIC = 0x00000001,
+
+        /// <summary>
+        /// 0x0001 0000: This role can use Ppl Para Track
         /// </summary>
         PARAGONIAN = 0x00010000,
 
