@@ -4,7 +4,7 @@
     /// 64 bits access permissions
     /// </summary>
     [Flags]
-    public enum ParaPermissions : ulong
+    public enum ParaPermissions : long
     {
         NONE = 0x0000000000000000,
 
@@ -19,39 +19,39 @@
         PARAGONIAN = 0x0000000000000002,
 
         /// <summary>
-        /// 0x2000 0000 0000 0000
+        /// 0x0100 0000 0000 0000
         /// </summary>
-        PROPERTY_CREATE = 0x0200000000000000,
+        PROPERTY_CREATE = 0x0100000000000000,
 
         /// <summary>
-        /// 0x4000 0000 0000 0000
+        /// 0x0200 0000 0000 0000
         /// </summary>
-        PROPERTY_UPDATE = 0x0400000000000000,
+        PROPERTY_UPDATE = 0x0200000000000000,
 
         /// <summary>
-        /// 0x8000 0000 0000 0000
+        /// 0x0400 0000 0000 0000
         /// </summary>
-        PROPERTY_DELETE = 0x0800000000000000,
+        PROPERTY_DELETE = 0x0400000000000000,
+
+        /// <summary>
+        /// 0x0800 0000 0000 0000
+        /// </summary>
+        MANAGEMENTCOMPANY_CREATE = 0x0800000000000000,
 
         /// <summary>
         /// 0x1000 0000 0000 0000
         /// </summary>
-        MANAGEMENTCOMPANY_CREATE = 0x1000000000000000,
+        MANAGEMENTCOMPANY_UPDATE = 0x1000000000000000,
 
         /// <summary>
         /// 0x2000 0000 0000 0000
         /// </summary>
-        MANAGEMENTCOMPANY_UPDATE = 0x2000000000000000,
-
-        /// <summary>
-        /// 0x4000 0000 0000 0000
-        /// </summary>
-        MANAGEMENTCOMPANY_DELETE = 0x4000000000000000
+        MANAGEMENTCOMPANY_DELETE = 0x2000000000000000
             ,
         /// <summary>
-        /// 0x8000, 0000, 0000, 0000
+        /// 0x4000, 0000, 0000, 0000
         /// </summary>
-        SUPERUSER = 0x8000000000000000
+        SUPERUSER = 0x4000000000000000
     }
 
     public enum FrequencyType
