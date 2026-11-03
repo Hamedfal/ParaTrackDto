@@ -1,6 +1,4 @@
-﻿using ParaTrackDto.Types;
-
-namespace ParaTrackDto.Models
+﻿namespace ParaTrackDto.Models
 {
     public class UserDto
     {
@@ -14,9 +12,11 @@ namespace ParaTrackDto.Models
 
         public string? Mobile { get; set; }
 
-        public ParaLevel ParaLevel { get; set; } = 0;
+        public Guid? DefaultRoleId { get; set; }
 
         public bool? IsActive { get; set; }
+
+        public AccessRoleDto? DefaultRole { get; set; } = null;
 
         public ICollection<UserCompanyDto>? UserCompanies { get; set; } = null;
     }

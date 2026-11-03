@@ -1,4 +1,4 @@
-﻿namespace ParaTrackDto
+﻿namespace ParaTrackDto.Types
 {
     public static class ParaConstants
     {
@@ -10,6 +10,6 @@
 
         public const string ClaimMobile = "paraMobile";
 
-        public const string ClaimParaLevel = "paraLevel";
+        public const string ClaimDefaultPermission = "paraDefaultPermission";
     }
 }
