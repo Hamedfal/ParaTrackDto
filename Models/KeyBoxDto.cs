@@ -19,5 +19,7 @@
         public PropertyDto? Property { get; set; } = null;
 
         public ICollection<KeyRingDto>? KeyRings { get; set; } = null;
+
+        public ICollection<KeyAuditScheduleDto>? KeyAuditSchedules { get; set; } = null;
     }
 }

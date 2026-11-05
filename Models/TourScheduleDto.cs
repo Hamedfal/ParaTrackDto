@@ -1,31 +1,19 @@
-﻿using ParaTrackDto.Types;
-
-namespace ParaTrackDto.Models
+﻿namespace ParaTrackDto.Models
 {
     public class TourScheduleDto
     {
-        public Guid ScheduleId { get; set; }
+        public Guid TourScheduleId { get; set; }
 
         public Guid? TourId { get; set; }
 
-        public FrequencyType? Frequency { get; set; }
+        public Guid RecurrencePatternId { get; set; }
 
-        public List<DayOfWeek>? TargetDays { get; set; }
+        public DateTimeOffset? RangeStartDate { get; set; }
 
-        public bool? IncludeHolidays { get; set; }
+        public DateTimeOffset? RangeEndDate { get; set; }
 
-        public bool? WeekdaysOnly { get; set; }
+        public virtual TourDto? Tour { get; set; } = null;
 
-        public bool? WeekendsOnly { get; set; }
-
-        public int? HourInterval { get; set; }
-
-        public List<TimeOnly>? SpecificTimes { get; set; }
-
-        public TimeOnly? WindowStart { get; set; }
-
-        public TimeOnly? WindowEnd { get; set; }
-
-        public TourDto? Tour { get; set; } = null;
+        public virtual RecurrencePatternDto? RecurrencePattern { get; set; } = null;
     }
 }
