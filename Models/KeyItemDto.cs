@@ -10,8 +10,6 @@ namespace ParaTrackDto.Models
 
         public Guid? KeyRingId { get; set; }
 
-        public Guid? KeyBoxId { get; set; }
-
         public KeyType? KeyType { get; set; }
 
         public string? LocationNotes { get; set; }
@@ -29,7 +27,5 @@ namespace ParaTrackDto.Models
         public PropertyDto? Property { get; set; } = null;
 
         public KeyRingDto? KeyRing { get; set; } = null;
-
-        public KeyBoxDto? KeyBox { get; set; } = null;
     }
 }

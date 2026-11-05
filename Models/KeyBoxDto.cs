@@ -19,7 +19,5 @@
         public PropertyDto? Property { get; set; } = null;
 
         public ICollection<KeyRingDto>? KeyRings { get; set; } = null;
-
-        public ICollection<KeyItemDto>? KeyItems { get; set; } = null;
     }
 }

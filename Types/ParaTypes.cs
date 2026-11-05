@@ -54,11 +54,13 @@
         SUPERUSER = 0x4000000000000000
     }
 
-    public enum FrequencyType
+    public enum RecurrenceType
     {
-        Hourly = 0,
-        Daily = 1,
-        Weekly = 2
+        Hourly,
+        Daily,
+        Weekly,
+        Monthly,
+        Yearly
     }
 
     public enum PatrolStatus

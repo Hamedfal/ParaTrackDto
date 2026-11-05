@@ -4,7 +4,7 @@
     {
         public Guid KeyActionId { get; set; }
 
-        public Guid? KeyItemId { get; set; }
+        public Guid? KeyRingId { get; set; }
 
         public Guid? CheckedOutByUserId { get; set; }
 
@@ -21,7 +21,7 @@
 
         public bool? SoftDelete { get; set; }
 
-        public KeyItemDto? KeyItem { get; set; } = null;
+        public KeyRingDto? KeyRing { get; set; } = null;
 
         public UserDto? CheckedOutByUser { get; set; } = null;
 
