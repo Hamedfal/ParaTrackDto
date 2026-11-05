@@ -28,6 +28,8 @@
 
         public string? MediaType3 { get; set; }
 
+        public bool? IsActive { get; set; }
+
         public PropertyDto? Property { get; set; } = null;
     }
 }
