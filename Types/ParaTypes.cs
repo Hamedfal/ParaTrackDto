@@ -63,6 +63,41 @@
         Yearly
     }
 
+    [Flags]
+    public enum RecurrenceDayFlags
+    {
+        None = 0,
+        Sunday = 1,
+        Monday = 2,
+        Tuesday = 4,
+        Wednesday = 8,
+        Thursday = 16,
+        Friday = 32,
+        Saturday = 64
+    }
+
+    public enum RecurrenceTimePatternMode
+    {
+        SpecificTimes = 0,
+        EveryNHours = 1
+    }
+
+    public enum RecurrenceMonthlyPatternMode
+    {
+        DayOfMonth = 0,
+        NthWeekday = 1,
+        MinimumDaysApart = 2
+    }
+
+    public enum RecurrenceOrdinal
+    {
+        First = 1,
+        Second = 2,
+        Third = 3,
+        Fourth = 4,
+        Last = 5
+    }
+
     public enum PatrolStatus
     {
         NONE = 0,
