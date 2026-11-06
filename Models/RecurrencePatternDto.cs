@@ -6,7 +6,7 @@ namespace ParaTrackDto.Models
     {
         public Guid PatternId { get; set; }
 
-        public RecurrenceType? Type { get; set; }
+        public RecurrenceType? PatternType { get; set; }
 
         // e.g., every 2 weeks / every 3 months
         public int? Interval { get; set; }
@@ -46,6 +46,15 @@ namespace ParaTrackDto.Models
 
         // Optional yearly selector (for yearly cadence)
         public int? MonthOfYear { get; set; }
+
+        // Yearly pattern mode
+        public RecurrenceYearlyPatternMode? YearlyPatternMode { get; set; }
+
+        // Nth-weekday yearly rule (e.g., second Wednesday of June)
+        public RecurrenceOrdinal? YearlyOrdinal { get; set; }
+        public DayOfWeek? YearlyDayOfWeek { get; set; }
+
+        public string? PatternString { get; set; }
 
         public virtual ICollection<RecurrencePatternTimeDto>? TimesOfDay { get; set; } = null;
     }

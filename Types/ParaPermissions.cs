@@ -19,6 +19,11 @@ public enum ParaPermissions : long
     PARAGONIAN = 0x0000000000000002,
 
     /// <summary>
+    /// 0x0002, 0x, 0x, 0x
+    /// </summary>
+    RECURRENT_PATTERN_CREATE = 0x0002000000000000,
+
+    /// <summary>
     /// 0x0004, 0x, 0x, 0x
     /// </summary>
     TOUR_CREATE = 0x0004000000000000,

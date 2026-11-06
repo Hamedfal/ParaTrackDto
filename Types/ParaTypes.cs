@@ -35,6 +35,12 @@ public enum RecurrenceMonthlyPatternMode
     MinimumDaysApart = 2
 }
 
+public enum RecurrenceYearlyPatternMode
+{
+    DayOfMonth = 0,
+    NthWeekday = 1
+}
+
 public enum RecurrenceOrdinal
 {
     First = 1,

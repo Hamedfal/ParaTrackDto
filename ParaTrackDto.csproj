@@ -21,10 +21,6 @@
     </PropertyGroup>
 
     <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Staging|AnyCPU'">
-      <DefineConstants>TRACE;DEBUG</DefineConstants>
-    </PropertyGroup>
-
-    <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Staging|AnyCPU'">
         <DefineConstants>TRACE;QA</DefineConstants>
         <Optimize>false</Optimize>
     </PropertyGroup>
