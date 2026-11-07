@@ -1,6 +1,6 @@
 ﻿namespace ParaTrackDto.Types;
 
-public enum RecurrenceType
+public enum ScheduleType
 {
     Hourly,
     Daily,
@@ -10,7 +10,7 @@ public enum RecurrenceType
 }
 
 [Flags]
-public enum RecurrenceDayFlags
+public enum ScheduleDayFlags
 {
     None = 0,
     Sunday = 1,
@@ -22,26 +22,26 @@ public enum RecurrenceDayFlags
     Saturday = 64
 }
 
-public enum RecurrenceTimePatternMode
+public enum ScheduleTimePatternMode
 {
     SpecificTimes = 0,
     EveryNHours = 1
 }
 
-public enum RecurrenceMonthlyPatternMode
+public enum ScheduleMonthlyPatternMode
 {
     DayOfMonth = 0,
     NthWeekday = 1,
     MinimumDaysApart = 2
 }
 
-public enum RecurrenceYearlyPatternMode
+public enum ScheduleYearlyPatternMode
 {
     DayOfMonth = 0,
     NthWeekday = 1
 }
 
-public enum RecurrenceOrdinal
+public enum ScheduleOrdinal
 {
     First = 1,
     Second = 2,

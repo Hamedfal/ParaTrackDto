@@ -2,17 +2,17 @@
 
 namespace ParaTrackDto.Models
 {
-    public class RecurrencePatternDto
+    public class RecPatternDto
     {
-        public Guid PatternId { get; set; }
+        public Guid RecPatternId { get; set; }
 
-        public RecurrenceType? PatternType { get; set; }
+        public ScheduleType? PatternType { get; set; }
 
         // e.g., every 2 weeks / every 3 months
         public int? Interval { get; set; }
 
         // Bitmask for day filtering (Sunday..Saturday)
-        public RecurrenceDayFlags? DayFlags { get; set; }
+        public ScheduleDayFlags? DayFlags { get; set; }
 
         // Additional day-set selectors
         public bool? IncludeWeekdays { get; set; }
@@ -20,7 +20,7 @@ namespace ParaTrackDto.Models
         public bool? IncludeHolidays { get; set; }
 
         // Intraday behavior (specific times list vs every N hours)
-        public RecurrenceTimePatternMode? TimePatternMode { get; set; }
+        public ScheduleTimePatternMode? TimePatternMode { get; set; }
 
         // Used when TimePatternMode = EveryNHours
         public int? HourInterval { get; set; }
@@ -32,13 +32,13 @@ namespace ParaTrackDto.Models
         public bool? IsOvernightWindow { get; set; }
 
         // Monthly pattern mode
-        public RecurrenceMonthlyPatternMode? MonthlyPatternMode { get; set; }
+        public ScheduleMonthlyPatternMode? MonthlyPatternMode { get; set; }
 
         // DayOfMonth monthly rule (e.g., day 10)
         public int? DayOfMonth { get; set; }
 
         // Nth-weekday monthly rule (e.g., first Monday)
-        public RecurrenceOrdinal? MonthlyOrdinal { get; set; }
+        public ScheduleOrdinal? MonthlyOrdinal { get; set; }
         public DayOfWeek? MonthlyDayOfWeek { get; set; }
 
         // Minimum days apart monthly rule (e.g., once a month at least 14 days apart)
@@ -48,14 +48,14 @@ namespace ParaTrackDto.Models
         public int? MonthOfYear { get; set; }
 
         // Yearly pattern mode
-        public RecurrenceYearlyPatternMode? YearlyPatternMode { get; set; }
+        public ScheduleYearlyPatternMode? YearlyPatternMode { get; set; }
 
         // Nth-weekday yearly rule (e.g., second Wednesday of June)
-        public RecurrenceOrdinal? YearlyOrdinal { get; set; }
+        public ScheduleOrdinal? YearlyOrdinal { get; set; }
         public DayOfWeek? YearlyDayOfWeek { get; set; }
 
         public string? PatternString { get; set; }
 
-        public virtual ICollection<RecurrencePatternTimeDto>? TimesOfDay { get; set; } = null;
+        public virtual ICollection<RecPatternTimeDto>? TimesOfDay { get; set; } = null;
     }
 }
