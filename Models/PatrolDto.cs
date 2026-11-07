@@ -10,7 +10,7 @@ namespace ParaTrackDto.Models
 
         public Guid? TourId { get; set; }
 
-        public Guid? ScheduleId { get; set; }
+        public Guid? TourScheduleId { get; set; }
 
         public PatrolStatus? PatrolStatus { get; set; }
 

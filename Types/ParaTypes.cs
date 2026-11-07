@@ -60,7 +60,9 @@ public enum PatrolStatus
 
     COMPLETED,
 
-    MISSED
+    MISSED,
+
+    CANCELLED
 }
 
 public enum IncidentPriority

@@ -12,6 +12,8 @@
 
         public DateTimeOffset? RangeEndDate { get; set; }
 
+        public bool? IsActive { get; set; }
+
         public virtual TourDto? Tour { get; set; } = null;
 
         public virtual RecPatternDto? RecPattern { get; set; } = null;
