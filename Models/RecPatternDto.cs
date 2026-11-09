@@ -37,6 +37,8 @@ namespace ParaTrackDto.Models
         // DayOfMonth monthly rule (e.g., day 10)
         public int? DayOfMonth { get; set; }
 
+        public string? DaysOfMonth { get; set; }
+
         // Nth-weekday monthly rule (e.g., first Monday)
         public ScheduleOrdinal? MonthlyOrdinal { get; set; }
         public DayOfWeek? MonthlyDayOfWeek { get; set; }
