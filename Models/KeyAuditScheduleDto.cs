@@ -12,6 +12,8 @@
 
         public DateTimeOffset? RangeEndDate { get; set; }
 
+        public bool IncludeHolidays { get; set; }
+
         public virtual KeyBoxDto? KeyBox { get; set; } = null;
 
         public virtual RecPatternDto? RecPattern { get; set; } = null;

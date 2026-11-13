@@ -17,7 +17,6 @@ namespace ParaTrackDto.Models
         // Additional day-set selectors
         public bool? IncludeWeekdays { get; set; }
         public bool? IncludeWeekends { get; set; }
-        public bool? IncludeHolidays { get; set; }
 
         // Intraday behavior (specific times list vs every N hours)
         public ScheduleTimePatternMode? TimePatternMode { get; set; }
