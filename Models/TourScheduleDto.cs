@@ -16,7 +16,7 @@
 
         public DateTimeOffset? LastProcessedTime { get; set; }
 
-        public DateTimeOffset? ProcessedWindowEnd { get; set; }
+        public DateTimeOffset? LastOccurrence { get; set; }
 
         public bool? IsActive { get; set; }
 

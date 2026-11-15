@@ -1,4 +1,6 @@
-﻿namespace ParaTrackDto.Models
+﻿using ParaTrackDto.Types;
+
+namespace ParaTrackDto.Models
 {
     public class ManagementCompanyDto
     {
@@ -13,6 +15,8 @@
         public string? ContactPhone { get; set; }
 
         public bool? IsActive { get; set; }
+
+        public HolidayType? HolidayType { get; set; }
 
         public ICollection<PropertyDto>? Properties { get; set; } = null;
     }

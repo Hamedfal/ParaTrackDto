@@ -14,6 +14,12 @@
 
         public bool IncludeHolidays { get; set; }
 
+        public DateTimeOffset? LastProcessedTime { get; set; }
+
+        public DateTimeOffset? LastOccurrence { get; set; }
+
+        public bool IsActive { get; set; } = true;
+
         public virtual KeyBoxDto? KeyBox { get; set; } = null;
 
         public virtual RecPatternDto? RecPattern { get; set; } = null;

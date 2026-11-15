@@ -1,5 +1,12 @@
 ﻿namespace ParaTrackDto.Types;
 
+[Flags]
+public enum HolidayType
+{
+    ONTARIO = 1,
+    FEDERAL = 2,
+}
+
 public enum ScheduleType
 {
     Hourly,
