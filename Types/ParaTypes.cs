@@ -5,6 +5,11 @@ public enum HolidayType
 {
     ONTARIO = 1,
     FEDERAL = 2,
+    CIVIC = 4,
+    REMEMBRANCE = 8,
+    EASTER_SUNDAY = 16,
+    EASTER_MONDAY = 32,
+    TRUTH_RECONCILIATION = 64,
 }
 
 public enum ScheduleType
