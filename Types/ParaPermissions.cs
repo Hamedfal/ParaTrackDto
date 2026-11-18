@@ -19,6 +19,21 @@ public enum ParaPermissions : long
     PARAGONIAN = 0x0000000000000002,
 
     /// <summary>
+    /// 0x0000, 4000x, 0x, 0x
+    /// </summary>
+    PATROL_DELETE = 0x0000400000000000,
+
+    /// <summary>
+    /// 0x0000, 8000x, 0x, 0x
+    /// </summary>
+    PATROL_UPDATE = 0x0000800000000000,
+
+    /// <summary>
+    /// 0x0001, 0x, 0x, 0x
+    /// </summary>
+    PATROL_CREATE = 0x0001000000000000,
+
+    /// <summary>
     /// 0x0002, 0x, 0x, 0x
     /// </summary>
     RECURRENT_PATTERN_CREATE = 0x0002000000000000,
