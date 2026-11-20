@@ -4,8 +4,6 @@
     {
         public Guid KeyRingId { get; set; }
 
-        public Guid? PropertyId { get; set; }
-
         public Guid? KeyBoxId { get; set; }
 
         public string? KeyRingName { get; set; }

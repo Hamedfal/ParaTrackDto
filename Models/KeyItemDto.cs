@@ -6,8 +6,6 @@ namespace ParaTrackDto.Models
     {
         public Guid KeyItemId { get; set; }
 
-        public Guid? PropertyId { get; set; }
-
         public Guid? KeyRingId { get; set; }
 
         public KeyType? KeyType { get; set; }
