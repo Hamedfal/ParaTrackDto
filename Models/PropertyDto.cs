@@ -19,5 +19,7 @@
         public ICollection<TourDto>? Tours { get; set; } = null;
 
         public ICollection<CheckpointDto>? Checkpoints { get; set; } = null;
+
+        public ICollection<KeyBoxDto>? KeyBoxes { get; set; } = null;
     }
 }

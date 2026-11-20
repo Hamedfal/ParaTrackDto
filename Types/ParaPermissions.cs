@@ -19,54 +19,39 @@ public enum ParaPermissions : long
     PARAGONIAN = 0x0000000000000002,
 
     /// <summary>
-    /// 0x0000, 4000x, 0x, 0x
+    /// 0x0, 0x, 0x, 0x0004
     /// </summary>
-    PATROL_DELETE = 0x0000400000000000,
-
-    /// <summary>
-    /// 0x0000, 8000x, 0x, 0x
-    /// </summary>
-    PATROL_UPDATE = 0x0000800000000000,
-
-    /// <summary>
-    /// 0x0001, 0x, 0x, 0x
-    /// </summary>
-    PATROL_CREATE = 0x0001000000000000,
-
-    /// <summary>
-    /// 0x0002, 0x, 0x, 0x
-    /// </summary>
-    RECURRENT_PATTERN_CREATE = 0x0002000000000000,
+    RECURRENT_PATTERN_CREATE = 0x0000000000000004,
 
     /// <summary>
     /// 0x0004, 0x, 0x, 0x
     /// </summary>
-    TOUR_CREATE = 0x0004000000000000,
+    PATROL_CREATE = 0x0004000000000000,
 
     /// <summary>
     /// 0x0008, 0x, 0x, 0x
     /// </summary>
-    TOUR_UPDATE = 0x0008000000000000,
+    PATROL_UPDATE = 0x0008000000000000,
 
     /// <summary>
     /// 0x0010, 0x, 0x, 0x
     /// </summary>
-    TOUR_DELETE = 0x0010000000000000,
+    PATROL_DELETE = 0x0010000000000000,
 
     /// <summary>
     /// 0x0020, 0x, 0x, 0x
     /// </summary>
-    CHECKPOINT_CREATE = 0x0020000000000000,
+    PROPERTYDATA_CREATE = 0x0020000000000000,
 
     /// <summary>
     /// 0x0040, 0x, 0x, 0x
     /// </summary>
-    CHECKPOINT_UPDATE = 0x0040000000000000,
+    PROPERTYDATA_UPDATE = 0x0040000000000000,
 
     /// <summary>
     /// 0x0080, 0x, 0x, 0x
     /// </summary>
-    CHECKPOINT_DELETE = 0x0080000000000000,
+    PROPERTYDATA_DELETE = 0x0080000000000000,
 
     /// <summary>
     /// 0x0100, 0x, 0x, 0x

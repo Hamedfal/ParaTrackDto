@@ -22,8 +22,6 @@ namespace ParaTrackDto.Models
 
         public DateTimeOffset? EndTime { get; set; }
 
-        public string? AuditComments { get; set; }
-
         public virtual KeyBoxDto? KeyBox { get; set; } = null;
 
         public virtual KeyAuditScheduleDto? KeyAuditSchedule { get; set; } = null;
