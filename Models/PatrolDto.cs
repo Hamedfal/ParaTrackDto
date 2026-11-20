@@ -16,6 +16,10 @@ namespace ParaTrackDto.Models
 
         public Guid? UserId { get; set; }
 
+        public DateTimeOffset? ScheduledTime { get; set; }
+
+        public TimeSpan? ScheduledWindow { get; set; }
+
         public DateTimeOffset? StartTime { get; set; }
 
         public DateTimeOffset? EndTime { get; set; }
