@@ -6,6 +6,8 @@
 
         public Guid PropertyId { get; set; }
 
+        public string? CheckpointName { get; set; }
+
         public string? Instructions { get; set; }
 
         public string? QrCode { get; set; }

@@ -1,4 +1,6 @@
-﻿namespace ParaTrackDto.Models
+﻿using ParaTrackDto.Types;
+
+namespace ParaTrackDto.Models
 {
     public class PatrolActionDto
     {
@@ -9,6 +11,8 @@
         public Guid? UserId { get; set; }
 
         public Guid? CheckpointId { get; set; }
+
+        public PatrolStatus? CheckpointStatus { get; set; }
 
         public DateTimeOffset? ActionTime { get; set; }
 

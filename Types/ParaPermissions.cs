@@ -24,6 +24,11 @@ public enum ParaPermissions : long
     RECURRENT_PATTERN_CREATE = 0x0000000000000004,
 
     /// <summary>
+    /// 0x, 0x4000, 0x, 0x
+    /// </summary>
+    PATROL = 0x0000400000000000,
+
+    /// <summary>
     /// 0x, 0x8000, 0x, 0x
     /// </summary>
     KEYAUDIT_CREATE = 0x0000800000000000,
