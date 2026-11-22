@@ -19,5 +19,7 @@ namespace ParaTrackDto.Models
         public HolidayType? HolidayType { get; set; }
 
         public ICollection<PropertyDto>? Properties { get; set; } = null;
+
+        public ICollection<CompanyIncidentTypeDto>? IncidentTypes { get; set; } = null;
     }
 }

@@ -89,7 +89,6 @@ public enum IncidentPriority
 public enum IncidentStatus
 {
     OPEN = 0,
-    INPROGRESS,
     ONHOLD,
     CLOSED
 }

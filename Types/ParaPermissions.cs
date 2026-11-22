@@ -24,6 +24,21 @@ public enum ParaPermissions : long
     RECURRENT_PATTERN_CREATE = 0x0000000000000004,
 
     /// <summary>
+    /// 0x, 0x0200, 0x, 0x
+    /// </summary>
+    INCIDENT = 0x0000020000000000,
+
+    /// <summary>
+    /// 0x, 0x0400, 0x, 0x
+    /// </summary>
+    INCIDENT_UPDATE = 0x0000040000000000,
+
+    /// <summary>
+    /// 0x, 0x0800, 0x, 0x
+    /// </summary>
+    INCIDENT_DELETE = 0x0000080000000000,
+
+    /// <summary>
     /// 0x, 0x1000, 0x, 0x
     /// </summary>
     PATROLACTION = 0x0000100000000000,
