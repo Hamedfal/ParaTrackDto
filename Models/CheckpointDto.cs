@@ -16,7 +16,7 @@
 
         public bool? PictureRequired { get; set; }
 
-        public string? GreenComments { get; set; }
+        public string? GreenComment { get; set; }
 
         public string? MediaUrl1 { get; set; }
 
