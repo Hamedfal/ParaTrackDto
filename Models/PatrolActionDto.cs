@@ -22,7 +22,7 @@ namespace ParaTrackDto.Models
 
         public bool? HasIncident { get; set; }
 
-        public string? GreenComment { get; set; }
+        public string? Comment { get; set; }
 
         public bool SoftDelete { get; set; }
 

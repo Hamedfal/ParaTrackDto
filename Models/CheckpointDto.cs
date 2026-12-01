@@ -18,20 +18,14 @@
 
         public string? GreenComment { get; set; }
 
-        public string? MediaUrl1 { get; set; }
+        public string? MediaUrl { get; set; }
 
-        public string? MediaType1 { get; set; }
-
-        public string? MediaUrl2 { get; set; }
-
-        public string? MediaType2 { get; set; }
-
-        public string? MediaUrl3 { get; set; }
-
-        public string? MediaType3 { get; set; }
+        public string? MediaType { get; set; }
 
         public bool? IsActive { get; set; }
 
         public PropertyDto? Property { get; set; } = null;
+
+        public ICollection<ChecklistDto>? Checklists { get; set; } = null;
     }
 }
