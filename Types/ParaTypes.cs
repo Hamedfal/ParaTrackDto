@@ -98,3 +98,16 @@ public enum KeyType
     KEY = 0,
     FOB = 1
 }
+
+public enum MediaStorageType
+{
+    SharedFolder,
+
+    SqlServer,
+
+    DirectUrl,
+
+    AzureStorage,
+
+    AmazonS3
+}

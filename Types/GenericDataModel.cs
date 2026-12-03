@@ -1,4 +1,4 @@
-﻿namespace ParaTrackDto.Models
+﻿namespace ParaTrackDto.Types
 {
     public class GenericDataModel<T>
     {

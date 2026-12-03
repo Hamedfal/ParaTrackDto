@@ -12,9 +12,7 @@ public class KeyAuditActionDto
 
     public bool? IsMissing { get; set; }
 
-    public string? MediaUrl { get; set; }
-
-    public string? MediaType { get; set; }
+    public bool? HasMedia { get; set; }
 
     public string? AuditComments { get; set; }
 

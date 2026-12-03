@@ -8,9 +8,7 @@ public class ChecklistDto
 
     public string? Description { get; set; }
 
-    public string? MediaUrl { get; set; }
-
-    public string? MediaType { get; set; }
+    public bool? HasMedia { get; set; }
 
     public CheckpointDto? Checkpoint { get; set; }
 }

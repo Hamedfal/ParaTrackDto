@@ -12,13 +12,13 @@ namespace ParaTrackDto.Models
 
         public string? LocationNotes { get; set; }
 
-        public string? MediaUrl { get; set; }
+        public bool? HasMedia { get; set; }
 
-        public string? MediaType { get; set; }
+        public string? LockMediaContent { get; set; }
 
-        public string? LockMediaUrl { get; set; }
+        public string? LockMediaContentType { get; set; }
 
-        public string? LockMediaType { get; set; }
+        public string? LockMediaStorageInfo { get; set; }
 
         public bool? SoftDelete { get; set; }
 

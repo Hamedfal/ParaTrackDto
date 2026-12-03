@@ -1,6 +1,4 @@
-﻿using System.ComponentModel.DataAnnotations;
-
-namespace ParaTrackDto.Models
+﻿namespace ParaTrackDto.Models
 {
     public class IncidentActionDto
     {
@@ -14,10 +12,7 @@ namespace ParaTrackDto.Models
 
         public string? Comments { get; set; }
 
-        public string? MediaUrl { get; set; }
-
-        [MaxLength(100)]
-        public string? MediaType { get; set; }
+        public bool? HasMedia { get; set; }
 
         public bool SoftDelete { get; set; }
 

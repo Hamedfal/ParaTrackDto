@@ -17,9 +17,7 @@
 
         public string? Comments { get; set; }
 
-        public string? MediaUrl { get; set; }
-
-        public string? MediaType { get; set; }
+        public bool? HasMedia { get; set; }
 
         public bool? SoftDelete { get; set; }
 
