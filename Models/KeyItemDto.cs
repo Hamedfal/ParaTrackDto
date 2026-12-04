@@ -14,11 +14,7 @@ namespace ParaTrackDto.Models
 
         public bool? HasMedia { get; set; }
 
-        public string? LockMediaContent { get; set; }
-
-        public string? LockMediaContentType { get; set; }
-
-        public string? LockMediaStorageInfo { get; set; }
+        public bool? HasLockMedia { get; set; }
 
         public bool? SoftDelete { get; set; }
 
