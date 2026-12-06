@@ -18,7 +18,7 @@ namespace ParaTrackDto.Models
 
         public bool? HasMedia { get; set; }
 
-        public bool? HasIncident { get; set; }
+        public Guid? HasIncidentId { get; set; }
 
         public string? Comment { get; set; }
 
